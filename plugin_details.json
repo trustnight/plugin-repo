@@ -5417,7 +5417,7 @@
           "extraction_model": {
             "type": "string",
             "default": "auto",
-            "description": "指定知识抽取模型名称 (对应 model_config.toml 中的 name)"
+            "description": "指定知识抽取模型名��� (对应 model_config.toml 中的 name)"
           }
         },
         "summarization": {
@@ -5468,7 +5468,7 @@
             "default": [
               "04:00"
             ],
-            "description": "每日自动导入的时间点列表 (24小时制)"
+            "description": "每日���动导入的时间点列表 (24小时制)"
           }
         },
         "filter": {
@@ -5534,7 +5534,7 @@
           "top_k_evidence": {
             "type": "integer",
             "default": 12,
-            "description": "构建画像时的证���数量上限"
+            "description": "构建画像时的证据数量上限"
           }
         },
         "memory": {
