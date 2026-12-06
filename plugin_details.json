@@ -2379,7 +2379,7 @@
     "manifest": {
       "manifest_version": 2,
       "id": "namchengwuqiu.gemini_drawer",
-      "version": "1.16.6",
+      "version": "1.16.7",
       "name": "Gemini 绘图",
       "description": "使用 Google Gemini API或着其他第三方平台提供的绘图服务，根据图片和提示词生成新图片。（现已支持视频生成）",
       "author": {
@@ -5417,7 +5417,7 @@
           "extraction_model": {
             "type": "string",
             "default": "auto",
-            "description": "指定知识抽取模型名��� (对应 model_config.toml 中的 name)"
+            "description": "指定知识抽取模型名称 (对应 model_config.toml 中的 name)"
           }
         },
         "summarization": {
@@ -5468,7 +5468,7 @@
             "default": [
               "04:00"
             ],
-            "description": "每日���动导入的时间点列表 (24小时制)"
+            "description": "每日自动导入的时间点列表 (24小时制)"
           }
         },
         "filter": {
@@ -5646,7 +5646,7 @@
     "manifest": {
       "manifest_version": 2,
       "id": "wentaoxian6-svg.rule-horror-plugin",
-      "version": "2.4.0",
+      "version": "2.7.0",
       "name": "规则怪谈插件",
       "description": "生成规则怪谈并进行互动游戏，支持 LLM 生成、提示、推理和多种结局判定。",
       "author": {
@@ -5657,17 +5657,17 @@
       "urls": {
         "repository": "https://github.com/wentaoxian6-svg/MaiBot-rule_horror_plugin",
         "homepage": "https://github.com/wentaoxian6-svg/MaiBot-rule_horror_plugin",
-        "documentation": "https://docs.mai-mai.org/develop/plugin-dev/",
+        "documentation": "https://github.com/wentaoxian6-svg/MaiBot-rule_horror_plugin/blob/main/README.md",
         "issues": "https://github.com/wentaoxian6-svg/MaiBot-rule_horror_plugin/issues"
       },
       "host_application": {
-        "min_version": "1.0.0",
-        "max_version": "1.99.99"
+        "min_version": "1.0.0"
       },
       "sdk": {
         "min_version": "2.4.0",
         "max_version": "2.99.99"
       },
+      "plugin_type": "game",
       "dependencies": [],
       "capabilities": [
         "send.text",
