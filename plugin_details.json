@@ -2379,7 +2379,7 @@
     "manifest": {
       "manifest_version": 2,
       "id": "namchengwuqiu.gemini_drawer",
-      "version": "1.17.1",
+      "version": "1.18.1",
       "name": "Gemini 绘图",
       "description": "使用 Google Gemini API或着其他第三方平台提供的绘图服务，根据图片和提示词生成新图片。（现已支持视频生成）",
       "author": {
@@ -2395,7 +2395,7 @@
       },
       "host_application": {
         "min_version": "1.4.4",
-        "max_version": "1.4.5"
+        "max_version": "1.4.11"
       },
       "sdk": {
         "min_version": "2.23.0",
@@ -4818,35 +4818,6 @@
         ]
       },
       "id": "sansenjian.quick_repeat"
-    }
-  },
-  {
-    "id": "checkin_plugin",
-    "manifest": {
-      "manifest_version": 1,
-      "name": "QQ自动群打卡插件",
-      "version": "1.0.10",
-      "description": "自动调用napcat接口获取群列表，实现批量群打卡，无命令触发，配置生效",
-      "author": {
-        "name": "miantaoo",
-        "url": "https://github.com/miantaoo"
-      },
-      "license": "GPL-3.0",
-      "host_application": {
-        "min_version": "0.10.0"
-      },
-      "homepage_url": "https://github.com/miantaoo/checkin_plugin",
-      "repository_url": "https://github.com/miantaoo/checkin_plugin",
-      "keywords": [
-        "签到",
-        "自动签到",
-        "checkin",
-        "自动化"
-      ],
-      "categories": [
-        "Utility Tools",
-        "External Integration"
-      ]
     }
   },
   {
@@ -7954,7 +7925,7 @@
           {
             "type": "command",
             "name": "merchant_rewrite",
-            "description": "临时开关播报 LLM 重写（仅管理员）"
+            "description": "临时开关播报 LLM ��写（仅管理员）"
           },
           {
             "type": "command",
