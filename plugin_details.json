@@ -7324,7 +7324,7 @@
     "id": "maibot-team.snowluma-adapter",
     "manifest": {
       "manifest_version": 2,
-      "version": "1.3.3",
+      "version": "1.3.5",
       "name": "OneBot 适配器",
       "description": "QQ OneBot v11 适配器，支持通用标准模式和特殊适配",
       "author": {
@@ -7347,7 +7347,7 @@
       },
       "host_application": {
         "min_version": "1.4.4",
-        "max_version": "1.4.99"
+        "max_version": "1.5.99"
       },
       "sdk": {
         "min_version": "2.19.0",
